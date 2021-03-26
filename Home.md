@@ -6,6 +6,7 @@
 ***
 Structure:
 
+* [Functional requirements](https://github.com/fpmi-tp2021/labrabota5-gr13-1-lab5-group13-1/wiki/Functional-requirements)
 * Functional requirements
 * File diagrams
 * Database scheme
