@@ -1,6 +1,6 @@
 # 📎 File diagrams
 
-<img data-canonical- src="https://github.com/fpmi-tp2021/labrabota5-gr13-1-lab5-group13-1/blob/master/doc/File%20Diagram.png" width="750" height="450"/>
+<img data-canonical- src="https://github.com/fpmi-tp2021/labrabota5-gr13-1-lab5-group13-1/blob/master/doc/File%20Diagram.png" width="90%" height="60%"/>
 
 _The application architecture is based on a client interface - server - structure_
 
