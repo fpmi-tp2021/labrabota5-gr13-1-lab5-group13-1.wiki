@@ -1,4 +1,4 @@
-# Database scheme
+# 📄 Database scheme
 
 <img data-canonical- src="https://github.com/fpmi-tp2021/labrabota5-gr13-1-lab5-group13-1/blob/master/doc/Database%20scheme.jpg" width="750" height="450"/>
 
