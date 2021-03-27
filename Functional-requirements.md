@@ -10,10 +10,10 @@
 
 * Administrator: 
 * Update data in the database: 
-   * * Update 
-   * *  Add 
-   * * Delete
-   * *  Show all information by specific query
+   * 📌  Update 
+   * 📌   Add 
+   * 📌  Delete
+   * 📌   Show all information by specific query
 
 *  Driver:
-      * *  Show data by specific query
+      * 📌   Show data by specific query
