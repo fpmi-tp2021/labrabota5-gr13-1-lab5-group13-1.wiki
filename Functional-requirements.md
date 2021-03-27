@@ -4,7 +4,7 @@
 ***
 
 
-<img data-canonical- src="https://github.com/fpmi-tp2021/labrabota5-gr13-1-lab5-group13-1/blob/master/doc/Use%20Case%20Diagram.png" width="80%" height="45%"/>
+<img data-canonical- src="https://github.com/fpmi-tp2021/labrabota5-gr13-1-lab5-group13-1/blob/master/doc/Use%20Case%20Diagram.png" width="80%" height="60%"/>
 
 ## _📃 *Usage scenarios*_
 
