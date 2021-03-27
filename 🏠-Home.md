@@ -6,7 +6,7 @@
 ***
 _Structure:_
 
-* [Functional requirements](https://github.com/fpmi-tp2021/labrabota5-gr13-1-lab5-group13-1/wiki/Functional-requirements)
+* [Functional requirements](https://github.com/fpmi-tp2021/labrabota5-gr13-1-lab5-group13-1/wiki/%F0%9F%93%88Functional-requirements)
 * [File diagrams](https://github.com/fpmi-tp2021/labrabota5-gr13-1-lab5-group13-1/wiki/File-diagrams)
 * [Database scheme](https://github.com/fpmi-tp2021/labrabota5-gr13-1-lab5-group13-1/wiki/Database-scheme)
 * [Project presentation](https://docs.google.com/presentation/d/16VyFU6_tEN4-aXj1F2JgpevwKh3QTbvzvioiTIwF_mU/edit#slide=id.gcb93bf3462_0_28)
