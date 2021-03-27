@@ -5,8 +5,8 @@
 _The application architecture is based on a client interface - server - structure_
 
 ## The application consists of the following files: 
-* main.c 
-* CarFleet.c 
-* CarFleet.h
+* 📌 main.c 
+* 📌 CarFleet.c 
+* 📌 CarFleet.h
 
 ### CarFleet.c and main.c access sqlite.h implementing work with the database
