@@ -1,8 +1,6 @@
 
  #  *Use case diagram*
 
-***
-
 
 <img data-canonical- src="https://github.com/fpmi-tp2021/labrabota5-gr13-1-lab5-group13-1/blob/master/doc/Use%20Case%20Diagram.png" width="90%" height="60%"/>
 
