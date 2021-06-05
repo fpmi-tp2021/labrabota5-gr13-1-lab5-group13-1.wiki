@@ -7,10 +7,10 @@
 ## _📃 *Usage scenarios*_
 
 * Administrator: 
-* 📌  Search Hotel       
-* 📌  Search Transport
-* 📌  Add Hotels To Favorites
-* 📌   Show all information by specific query
-
+* Update data in the database: 
+   * 📌  Update 
+   * 📌   Add 
+   * 📌  Delete
+   * 📌   Show all information by specific query
 *  Driver:
-      * 📌   View Booking
+      * 📌   Show data by specific query
